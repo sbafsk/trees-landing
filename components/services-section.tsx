@@ -34,10 +34,9 @@ export function ServicesSection() {
     <section id="services" className="py-24 bg-background relative overflow-hidden">
       <div className="absolute inset-0 opacity-5">
         <svg
-          className="absolute top-0 left-0 w-full h-full"
+          className="absolute top-0 left-0 w-full h-full text-primary"
           viewBox="0 0 800 600"
           fill="currentColor"
-          className="text-primary"
         >
           <g>
             <path d="M50,600 L50,500 L30,480 L10,460 L0,440 L10,440 L30,420 L50,400 L70,420 L90,440 L100,440 L90,460 L70,480 L50,500 Z" />

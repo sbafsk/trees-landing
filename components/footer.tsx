@@ -5,10 +5,9 @@ export function Footer() {
     <footer className="bg-primary text-primary-foreground py-12 relative overflow-hidden">
       <div className="absolute bottom-0 left-0 w-full h-32 opacity-20">
         <svg
-          className="absolute bottom-0 w-full h-full"
+          className="absolute bottom-0 w-full h-full text-accent"
           viewBox="0 0 1200 128"
           fill="currentColor"
-          className="text-accent"
         >
           <path d="M0,128 L0,96 L20,80 L40,64 L60,48 L80,32 L100,48 L120,64 L140,80 L160,96 L180,80 L200,64 L220,48 L240,32 L260,16 L280,32 L300,48 L320,64 L340,80 L360,96 L380,80 L400,64 L420,48 L440,32 L460,48 L480,64 L500,80 L520,96 L540,80 L560,64 L580,48 L600,32 L620,16 L640,32 L660,48 L680,64 L700,80 L720,96 L740,80 L760,64 L780,48 L800,32 L820,48 L840,64 L860,80 L880,96 L900,80 L920,64 L940,48 L960,32 L980,16 L1000,32 L1020,48 L1040,64 L1060,80 L1080,96 L1100,80 L1120,64 L1140,80 L1160,96 L1180,112 L1200,128 Z" />
         </svg>
