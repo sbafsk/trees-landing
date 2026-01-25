@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Generated files
+next-env.d.ts
+*.tsbuildinfo
+
+# Lock files
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Public assets (don't format)
+public/
+
+# Coverage
+coverage/

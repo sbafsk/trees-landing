@@ -1,0 +1,69 @@
+# Derived from docs/PROJECT_MANAGEMENT.md as of Sept 13, 2025
+# Portfolio projects and deployment status
+
+projects:
+  - id: maicemita-site
+    title: Maicemita Alfajores
+    category: E-commerce Platform
+    description: >-
+      Complete e-commerce solution for artisanal alfajores with online ordering,
+      payment processing, and inventory management.
+    image: /alfajores-ecommerce-website.jpg
+    status: Live Production
+    liveUrl: https://maicemita-site-p8nj28zae-sbafsks-projects.vercel.app
+    tech:
+      - Next.js 15
+      - TypeScript
+      - TailwindCSS
+
+  - id: personal-site
+    title: Portfolio Showcase
+    category: Professional Websites
+    description: >-
+      Modern portfolio websites for creative professionals with dynamic galleries
+      and contact management.
+    image: /creative-portfolio-website.png
+    status: Live Production
+    liveUrl: https://personal-site-lpwaqlv2j-sbafsks-projects.vercel.app
+    tech:
+      - Next.js 15
+      - TypeScript
+      - TailwindCSS
+
+  - id: avent-properties
+    title: Avent Properties
+    category: Property Management Platform
+    description: >-
+      Property management platform with tenant portals and operations dashboards.
+    image: /property-management-platform.jpg
+    status: Ready to Deploy Soon
+    target: Production launch this month
+    tech:
+      - Next.js
+      - TypeScript
+      - TailwindCSS
+
+  - id: pomodoro
+    title: Pomodoro
+    category: Productivity / Mobile
+    description: >-
+      Mobile timer app with focus modes and analytics.
+    image: /pomodoro-mobile-app.jpg
+    status: Ready to Deploy Soon
+    target: App store submission this month
+    tech:
+      - Flutter 3.35.3
+      - Dart 3.9.2
+
+  - id: train-uy
+    title: Train UY
+    category: Transportation Platform
+    description: >-
+      Uruguay rail routes platform with route planning and station info.
+    image: /train-uy-platform.jpg
+    status: Ready to Deploy Soon
+    target: MVP deployment this month
+    tech:
+      - Next.js 15
+      - Supabase
+      - TypeScript

@@ -1,0 +1,9 @@
+# Text content for the portfolio section
+
+section:
+  title: Our Portfolio
+  subtitle: >-
+    Real projects delivering real results for businesses across Latin America and beyond.
+  ctaAllProjects: View All Projects
+  ctaVisitSite: Visit Site
+  ctaViewDetails: View Details
